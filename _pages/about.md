@@ -19,7 +19,7 @@ Contact: michael (dot) sander (at) polytechnique (dot) org
 Papers
 ---
 
-- Maxime Guigon, Lucas Dixon, Julien Randon-Furling, **M.S.**. Adelic Neural Network Architectures via Universal Approximation. Preprint, 2026.[Paper](https://arxiv.org/abs/2611.35077)
+- Maxime Guigon, Lucas Dixon, Julien Randon-Furling, **M.S.**. Adelic Neural Network Architectures via Universal Approximation. Preprint, 2026. [Paper](https://arxiv.org/abs/2611.35077)
 
 
 - Mathieu Blondel, **M.S.**, Germain Vivier-Ardisson, Tianlin Liu, Vincent Roulet. *On the Difficulty of Sequence-Level Supervised Learning for Autoregressive Language Models.* Preprint, 2026. [Paper](https://arxiv.org/abs/2611.16736)
